@@ -14,16 +14,16 @@
   - 
 
 * Hvis robot går av brettet blir den ødelagt og går tilbake til siste backup
- - 
+  - 
 
 * Oppdatere backup hvis robot blir stående på skiftenøkkelrute i slutten av en fase
- - 
+  - 
 
 * Flytte backup ved besøk på flagg
- - 
+  - 
 
 * Kunne spille en fullverdig runde med alle faser
- - 
+  - 
 
 * Få nye kort til ny runde
- - Øyvind
+  - Øyvind
