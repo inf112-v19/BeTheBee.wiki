@@ -4,8 +4,14 @@
 
 2. Play
 - Do card
-- Post-card
+- Post-card checks
 - - Check death 
 - - Check flag
+- - - Move backup.
 - - Check conveyor
 - Repeat
+
+3. Post-play
+- Checks
+- - Check wrench or something
+- "Respawn" deck
