@@ -4,5 +4,8 @@
 
 2. Play
 - Do card
-- Check death
+- Post-card
+- - Check death 
+- - Check flag
+- - Check conveyor
 - Repeat
