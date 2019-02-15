@@ -1,13 +1,13 @@
 * Kunne få alle typene bevegelseskort
 
 * Dele ut 9 kort
-- Øyvind
+- -  Øyvind
 
 * Velge 5 kort (godkjenne valg/si “nå er jeg klar”)
-- Jarle/Torjus
+-  - Jarle/Torjus
 
 * Eksekvere program utfra valgte kort
-- Marie
+- - Marie
 
 * Besøke flagg
 
