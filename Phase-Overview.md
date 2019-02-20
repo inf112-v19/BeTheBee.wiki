@@ -1,17 +1,21 @@
-1. Pre-play
-- Draw cards
-- Pick cards
+There are three phases, Pre-play, Play and Post-play
+## Pre-play
+### Draw cards
+Each player who doesn't have any Damage tokens, gets nine cards.
 
-2. Play
-- Do card
-- Post-card checks
-- - Check death 
-- - Check flag
-- - - Move backup.
-- - Check conveyor
-- Repeat
+One Damage token reduces the amount of Program cards the player can draw, by one.
+### Pick cards
+After the Program cards have been 
+## Play
+### Do card
+### Post-card checks
+* Check death 
+* Check flag
+    * Move backup.
+* Check conveyor
+### Repeat
 
-3. Post-play
-- Checks
-- - Check wrench or something
-- "Respawn" deck
+## Post-play
+* Checks
+    * Check wrench or something
+* "Respawn" deck
