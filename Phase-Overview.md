@@ -1,6 +1,6 @@
 # Phase overview
 
-There are three phases, Pre-play, Play and Post-play
+There are three phases, Pre-play, Play and Post-play.
 
 ## Pre-play
 
