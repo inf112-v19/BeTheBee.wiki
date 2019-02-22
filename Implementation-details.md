@@ -6,3 +6,6 @@ Cells and pieces:
 
 Falling outside the map:
 - Mappen sjekkes for Pieces hvert steg. Dersom NullPointerException, drep spilleren. Dersom Hole, drep spilleren.
+
+Drag and drop cards:
+- The Card(Stack) has a drag event listener, that does moveBy on every element in itself.
