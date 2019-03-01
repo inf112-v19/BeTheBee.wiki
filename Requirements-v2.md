@@ -1,4 +1,4 @@
-* Kunne få alle typene bevegelseskort
+~~* Kunne få alle typene bevegelseskort
   - Øyvind
 
 * Dele ut 9 kort
@@ -8,7 +8,7 @@
   - Jarle/Torjus
 
 * Eksekvere program utfra valgte kort
-  - Marie
+  - Marie~~
 
 * Besøke flagg
   - 
