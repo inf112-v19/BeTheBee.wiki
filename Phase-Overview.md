@@ -21,6 +21,11 @@ will be discarded.
 When the player announces he's done, he'll not be able to look at the
 cards or rearrange them.
 
+GAMELOGIC
+
+Do a billion checks. Move checks, damage checks.
+After checks, call the appropriate move actions. 
+
 ## Play
 
 ### Do card
