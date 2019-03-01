@@ -9,3 +9,8 @@ Falling outside the map:
 
 Drag and drop cards:
 - The Card(Stack) has a drag event listener, that does moveBy on every element in itself.
+
+Utføre bevegelser - Checks:
+- Alle moves som er større enn 1 blir gjort om til en liste med moves - Move 3 blir 3x Move 1.
+- Denne listen blir sjekket i Checks.
+- Spillet har et Checks object som har en kontroll på brettet, og sjekker moves opp mot en kopi av Playeren, og sender tilbake final PlayerActions - "denne spilleren bør bevege seg, denne spilleren bør bevege seg". 
