@@ -1,14 +1,14 @@
-~~* Kunne få alle typene bevegelseskort
-  - Øyvind
+~~* Kunne få alle typene bevegelseskort~~
+~~  - Øyvind~~
 
-* Dele ut 9 kort
-  -  Øyvind
+~~* Dele ut 9 kort~~
+~~  -  Øyvind~~
 
-* Velge 5 kort (godkjenne valg/si “nå er jeg klar”)
-  - Jarle/Torjus
+~~* Velge 5 kort (godkjenne valg/si “nå er jeg klar”)~~
+~~  - Jarle/Torjus~~
 
 * Eksekvere program utfra valgte kort
-  - Marie~~
+  - Marie
 
 * Besøke flagg
   - 
