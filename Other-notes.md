@@ -1,0 +1,1 @@
+Our board structure just finished. Communication between the player movements and the board should be easy to work with, creating GUI elements for and assigning them to their game logic counterparts will probably take a while, and we'll have to look for an effective solution.
