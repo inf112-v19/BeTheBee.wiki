@@ -7,14 +7,14 @@
 ~~* Velge 5 kort (godkjenne valg/si “nå er jeg klar”)~~
 ~~  - Jarle/Torjus~~
 
-* Eksekvere program utfra valgte kort
-  - Marie
+~~* Eksekvere program utfra valgte kort~~
+~~  - Marie~~
 
 * Besøke flagg
   - 
 
 ~~* Hvis robot går av brettet blir den ødelagt og går tilbake til siste backup~~
-  - 
+~~  - Øyvind~~
 
 * Oppdatere backup hvis robot blir stående på skiftenøkkelrute i slutten av en fase
   - 
@@ -25,5 +25,5 @@
 * Kunne spille en fullverdig runde med alle faser
   - 
 
-* Få nye kort til ny runde
-  - Øyvind
+~~* Få nye kort til ny runde~~
+~~  - Øyvind~~
