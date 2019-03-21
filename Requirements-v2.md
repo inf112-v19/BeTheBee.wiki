@@ -13,7 +13,7 @@
 * Besøke flagg
   - 
 
-* Hvis robot går av brettet blir den ødelagt og går tilbake til siste backup
+~~* Hvis robot går av brettet blir den ødelagt og går tilbake til siste backup~~
   - 
 
 * Oppdatere backup hvis robot blir stående på skiftenøkkelrute i slutten av en fase
