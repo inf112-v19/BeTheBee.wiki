@@ -1,3 +1,4 @@
 - With no current end screen, it's noted in the terminal with a lot of repeating prints when you win.
+- Both Flags are represented with the same sprite, but the bottom one is Flag1 and the top one is Flag2. You need to collect them in the correct order to win.
 - A current bug is that you have to click the "Ready" button twice if you want to pick cards again after the first time.
 - Note that in order to run both Main and all the tests you have to set the assets in your Configurations, as noted in the ReadMe.
